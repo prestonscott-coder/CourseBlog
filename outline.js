@@ -1,4 +1,4 @@
-This course is something I have curated and have committed to accomplishing to document my journey on teaching myself how to code and working towards getting a job. 
+/*This course is something I have curated and have committed to accomplishing to document my journey on teaching myself how to code and working towards getting a job. 
 
 This course will cover core concepts essential to starting with the proper foundation. I want to preface this by saying by no means will guarantee anyone a job and I am confident that I will make mistakes along the way.
 
@@ -31,4 +31,6 @@ Phase 1 - Build out your base by learning how to actually learn and the resource
     - The Feynman Technique for Code
     - Growth Mindset & Psychological Safety
     - Metacognition
-    - The Course Architecture 
+    - The Course Architecture */
+
+    
